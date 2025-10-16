@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "John Doe",
+        "role": "Product Manager",
+        "image": "/Images/ProductManager.jpg",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Beatae nulla explicabo optio, ipsum voluptate ullam cumque laboriosam expedita libero perspiciatis assumenda nesciunt deserunt nihil. Amet ducimus tempore minima tempora ullam?",
+        "contact": "https://wa.me/918866421921"
+    },
+    {
+        "id": 2,
+        "name": "Sarah johnson",
+        "role": "Accountant",
+        "image": "/Images/Accountant.jpg",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Beatae nulla explicabo optio, ipsum voluptate ullam cumque laboriosam expedita libero perspiciatis assumenda nesciunt deserunt nihil. Amet ducimus tempore minima tempora ullam?",
+        "contact": "https://wa.me/918866421921"
+    },
+    {
+        "id": 3,
+        "name": "Mike Mitchell",
+        "role": "CTO",
+        "image": "/Images/CTO.jpg",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Beatae nulla explicabo optio, ipsum voluptate ullam cumque laboriosam expedita libero perspiciatis assumenda nesciunt deserunt nihil. Amet ducimus tempore minima tempora ullam?",
+        "contact": "https://wa.me/918866421921"
+    },
+    {
+        "id": 4,
+        "name": "Austin Distel",
+        "role": "CEO",
+        "image": "/Images/CEO.jpg",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Beatae nulla explicabo optio, ipsum voluptate ullam cumque laboriosam expedita libero perspiciatis assumenda nesciunt deserunt nihil. Amet ducimus tempore minima tempora ullam?",
+        "contact": "https://wa.me/918866421921"
+    }
+]
