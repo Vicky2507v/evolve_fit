@@ -163,19 +163,19 @@ const Reviews = () => {
 
 const ContactUs = () => {
     const contacts = [
-        { name: "Facebook", img: "./Images/facebook.png" },
-        { name: "WhatsApp", img: "./Images/whatsapp.png" },
-        { name: "Instagram", img: "./Images/Instagram.png" },
-        { name: "Email", img: "./Images/gmail.png" },
+        { name: "Facebook", img: "./Images/facebook.png", href: "https://www.facebook.com/share/17ECmW98yc/"},
+        { name: "WhatsApp", img: "./Images/whatsapp.png", href: "https://wa.me/918866421921/"},
+        { name: "Instagram", img: "./Images/Instagram.png", href: "https://www.instagram.com/_.vicky.25_"},
+        { name: "Email", img: "./Images/gmail.png", href: "mailto:iamdon8898@gmail.com"},
     ];
 
     return (
         <div className="contact">
             {contacts.map((c, i) => (
-                <div key={i} className="contact-item">
+                <a key={i} className="contact-item" href={c.href} target='_blank' rel='noreferrer'>
                     <img src={c.img} alt={c.name} />
                     <p>{c.name}</p>
-                </div>
+                </a>
             ))}
         </div>
     );
